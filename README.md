@@ -86,12 +86,9 @@ Meus projetos exploram diferentes áreas, combinando programação, análise de 
 
 | Projeto | Descrição | Área | Tecnologias |
 |---|---|---|---|
-| 🌳 [**Detector de Desmatamento**](https://github.com/PhOlivs/APS_4sem) | Projeto voltado à identificação de áreas desmatadas por meio de imagens e dados de satélite. | Meio ambiente | `Python` |
 | 🪐 [**Simulador de Mecânica Celeste**](https://github.com/PhOlivs/Simulador_Mecanica_Celeste) | Simulação de corpos celestes e estudo de suas órbitas. | Física e astronomia | `Python` |
 | 🔭 [**Simulador de Lentes Gravitacionais**](https://github.com/PhOlivs/Simulador_LentesGravitacionais) | Exploração visual do efeito da gravidade sobre a trajetória da luz. | Astrofísica | `Python` |
-| 🧬 [**Estudos sobre Genes Cancerígenos**](https://github.com/PhOlivs/Estudo-ExploradorCancerigeno) | Análise exploratória de dados genéticos relacionados ao câncer. | Bioinformática | `Python` |
 | 🧬 [**Problemas de Rosalind**](https://github.com/PhOlivs/ProblemasRosalind) | Implementação de soluções para desafios computacionais de bioinformática. | Bioinformática | `Python` |
-| 💰 [**Inflação e Custo de Vida no Brasil**](https://github.com/PhOlivs/Projeto-IPCA) | Análise exploratória da evolução do IPCA brasileiro a partir de 2020. | Economia e dados | `R` |
 
 ---
 
